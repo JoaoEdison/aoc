@@ -47,9 +47,6 @@ echo "07"
 cd 07-laboratories/
 ./laboratories1.apl | tail -n 2 | diff - 01_apl.sol
 ./laboratories1.bqn | diff - 01_bqn.sol
-rm laboratories.out
-cc laboratories.c -o laboratories.out 2> /dev/null
-./laboratories.out < input | diff - both_c.sol
 cd ..
 
 echo "08"

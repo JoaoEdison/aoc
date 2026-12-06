@@ -1,5 +1,5 @@
 #!/usr/bin/env bqn
-DoWhile‿If ← •Import "../base_structures/flow.bqn"
+DoWhile‿If ← •Import "../../lib/flow.bqn"
 PartitionEnclose‿Partition ← •Import "../base_structures/apl.bqn"
 
 

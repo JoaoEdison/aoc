@@ -1,6 +1,6 @@
 #!/usr/bin/env bqn
+While‿DoWhile‿If ← •Import "../../lib/flow.bqn"
 NumDigits‿Dividers ← •Import "../base_structures/math.bqn"
-While‿DoWhile‿If ← •Import "../base_structures/flow.bqn"
 ⟨AllEqual⟩ ← •Import "../base_structures/util.bqn"
 ⟨Partition⟩ ← •Import "../base_structures/apl.bqn"
 
@@ -26,7 +26,7 @@ HasRepeatedDigits ← {
       divider ← (i-1)⊑v_dividers
       num_parts ← num_digits ÷ divider
       parts ← {(10⋆divider)|⌊n÷10⋆(divider×𝕩)}¨↕num_parts
- 
+
       If (AllEqual parts)‿{𝕤
         return ↩ 1
       }

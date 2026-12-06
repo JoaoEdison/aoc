@@ -1,5 +1,5 @@
 #!/usr/bin/env bqn
-⟨IfElse⟩ ← •Import "../base_structures/flow.bqn"
+⟨IfElse⟩ ← •Import "../../lib/flow.bqn"
 
 
 N2GreatestPossibleNumber ← {

@@ -1,6 +1,6 @@
 #!/usr/bin/env bqn
+⟨GetSmallest⟩ ← •Import "../../lib/utils.bqn"
 ⟨Partition⟩ ← •Import "../base_structures/apl.bqn"
-⟨GetSmallest⟩ ← •Import "../base_structures/utils.bqn"
 
 
 input ← •FLines"input"

@@ -19,6 +19,11 @@ GetSmallest ⇐ {⊏˜⟜(𝕨⊏⍋)𝕩}
 # 𝕨 array
 Has ⇐ {∨´𝕨=𝕩}
 
+# 𝕩 integer
+# 𝕨 array
+# Returns array
+Remove ⇐ {(𝕩↑𝕨)∾(𝕩+1)↓𝕨}
+
 # el item
 # arr array/set
 IdxOf ⇐ {

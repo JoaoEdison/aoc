@@ -1,6 +1,6 @@
 #!/usr/bin/env bqn
+⟨While⟩ ← •Import "../../lib/flow.bqn"
 Union‿Without ← •Import "../base_structures/apl.bqn"
-⟨While⟩ ← •Import "../base_structures/flow.bqn"
 PadMatrix‿IndicesRank2 ← •Import "../base_structures/2d.bqn"
 
 
@@ -12,7 +12,7 @@ NeighborsCoord ← {
   coord ← 𝕩
   ⥊{coord+𝕩}¨range
 }
- 
+
 # Bring the neighbors of 𝕩.
 # Returns an array of coordinates that aren't in 𝕨.
 Neighbors ← {

@@ -1,5 +1,5 @@
 #!/usr/bin/env bqn
-Switch‿If ← •Import "../base_structures/flow.bqn"
+Switch‿If ← •Import "../../lib/flow.bqn"
 
 
 input ← •FLines "input"

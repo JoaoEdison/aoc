@@ -10,7 +10,7 @@
 ⍝ Calculate the area of the hexahedron with square faces and sum 'min'.
 ⍝ Boxing turns on box data visualization in console.
 
-)COPY ../base_structures/utils.apl
+)COPY ../../lib/utils.apl
 
 
 input ← ⎕FIO[49] 'input'

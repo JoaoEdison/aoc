@@ -2,7 +2,7 @@
 
 # Written by João Manica
 
-⟨IfElse⟩ ← •Import "flow.bqn"
+⟨IfElse⟩ ← •Import "../../lib/flow.bqn"
 
 
 # 𝕩 integer >= 0

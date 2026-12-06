@@ -1,6 +1,6 @@
 #!/usr/bin/env bqn
+While‿IfElse‿If ← •Import "../../lib/flow.bqn"
 Partition‿Without‿Union ← •Import "../base_structures/apl.bqn"
-While‿IfElse‿If ← •Import "../base_structures/flow.bqn"
 IndicesRank2‿ToMatrix ← •Import "../base_structures/2d.bqn"
 Has‿IdxOf ← •Import "../base_structures/util.bqn"
 

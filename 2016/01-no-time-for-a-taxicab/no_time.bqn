@@ -1,6 +1,6 @@
 #!/usr/bin/env bqn
+IfElse‿If‿Switch ← •Import "../../lib/flow.bqn"
 Partition‿PartitionEnclose‿Intersection‿Union ← •Import "../base_structures/apl.bqn"
-IfElse‿If‿Switch ← •Import "../base_structures/flow.bqn"
 
 
 input ← ⊑•FLines"input"

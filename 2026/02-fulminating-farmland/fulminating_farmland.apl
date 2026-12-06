@@ -21,7 +21,7 @@ last_waypoint ← 'r'
   reference ← 'r'
   sum ← 0
   LOOP:
-    far ← 0 reference
+    far ← 0 0
     i ← 1
     BEGIN:
       last_waypoint ← reference

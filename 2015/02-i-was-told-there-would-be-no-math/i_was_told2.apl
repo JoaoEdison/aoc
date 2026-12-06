@@ -4,7 +4,7 @@
 ⍝ array.
 ⍝ Calculates the volume of the hexaedron plus two times the smallest faces.
 
-)COPY ../base_structures/utils.apl
+)COPY ../../lib/utils.apl
 
 
 input ← ⎕FIO[49] 'input'

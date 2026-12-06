@@ -1,6 +1,6 @@
 #!/usr/bin/env bqn
+⟨While⟩ ← •Import "../../lib/flow.bqn"
 ToMatrix‿IndicesRank2 ← •Import "../base_structures/2d.bqn"
-⟨While⟩ ← •Import "../base_structures/flow.bqn"
 Intersection‿Without‿Union ← •Import "../base_structures/apl.bqn"
 
 

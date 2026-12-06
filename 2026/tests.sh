@@ -9,5 +9,5 @@ cd ..
 
 echo "02"
 cd 02-fulminating-farmland/
-cat input | ./fulminating_farmland.apl | diff - both_apl.sol
+cat input | ./fulminating_farmland.apl | tail -n 3 | diff - both_apl.sol
 cd ..

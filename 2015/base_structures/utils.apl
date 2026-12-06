@@ -32,6 +32,10 @@ Has ← {∨/⍺=⍵}
 ⍝ ⍺ set
 Take ← {↑(⍵-1)↓⍵↑⍺}
 
+⍝ ⍵ integer
+⍝ ⍺ array
+Remove ← {((⍵-1)↑⍺),⍵↓⍺}
+
 ⍝ el item
 ⍝ arr array/set
 ∇Z← arr IdxOf el

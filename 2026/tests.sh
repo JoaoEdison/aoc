@@ -6,3 +6,8 @@ cd 01-dusty-shed/
 ./dusty_shed.apl | diff - both_apl.sol
 ./dusty_shed.bqn | diff - both_bqn.sol
 cd ..
+
+echo "02"
+cd 02-fulminating-farmland/
+cat input | ./fulminating_farmland.apl | diff - both_apl.sol
+cd ..

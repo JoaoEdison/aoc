@@ -1,9 +1,8 @@
 #!/usr/local/bin/apl -s
 
 
-⍝ Para cada árvore, se o próximo quadrado para baixo
-⍝ estiver contido dentro da área, e estiver presente no conjunto de árvores,
-⍝ conta 1.
+⍝ For each tree, if the next down square is inside the area and is in set of
+⍝ trees counts 1.
 
 input ← ⎕FIO[49] 'input'
 limit ← ≢input
